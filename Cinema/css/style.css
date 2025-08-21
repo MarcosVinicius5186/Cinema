@@ -1,0 +1,30 @@
+/* Example: apply style to an element with class 'lisbela' */
+.alterar {
+    color: darkred;
+    font-size:20px;
+}
+
+.mudar {
+
+color:darkblue;
+font-size:20px;
+}
+
+.seagreen {
+
+color:seagreen;
+font-size:20px;
+}
+
+
+a {
+
+text-decoration: none;
+
+}
+
+a {
+
+font-family: Arial;
+
+}
